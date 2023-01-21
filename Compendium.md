@@ -5,7 +5,6 @@ To start, all compendium resources have at least an `id` field and a `name` fiel
 ## Item
 
 Generic items only have three required fields, though different item types require different additional fields.
-
 ```
 {
   id: string,
@@ -13,22 +12,29 @@ Generic items only have three required fields, though different item types requi
   type: string
 }
 ```
-**type:** the type of item. e.g. weapon, armor, consumable, etc.
+_Fields:_
+* **type:** the type of item, e.g. weapon, armor, consumable, etc.
 
 ### Weapon
 
 ```
 Item {
-  damage: string,
+  damage: number,
   properties: string[]
 }
 ```
+_Fields:_
+* **damage:** the amount of damage done by this weapon per use
+* **properties:** the properties of this weapon that determine usage, e.g. ranged, magic, two-handed
 
 ### Armor
 
 ```
 Item {
-  ac: string,
+  ac: number,
   category: string
 }
 ```
+_Fields:_
+* **ac:** the defense value of the armor
+* **category:** the category of armor, e.g. light, medium, heavy
