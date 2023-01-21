@@ -51,7 +51,7 @@ _Fields:_
 * **ac:** the defense value of the armor
 * **category:** the category of armor, e.g. light, medium, heavy
 
-### Consumables
+### Consumable
 
 ```
 Item {
@@ -60,3 +60,19 @@ Item {
 ```
 _Fields:_
 * **effects:** effect values that can be applied to a target creature, e.g. a potion might have an effects value of { hp: 2 }
+
+## Class
+
+```
+{
+  id: string,
+  name: string,
+  baseHp: number,
+  baseDamage: number,
+  startingWeapons: string[],
+  startingArmor: string[],
+  startingSpells: string[],
+  startingItems: string[],
+  lvlGains: { [string]: number | string | string[] }[]
+}
+```
