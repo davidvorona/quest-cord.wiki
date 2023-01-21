@@ -24,7 +24,7 @@ Item {
 }
 ```
 _Fields:_
-* **damage:** the amount of damage done by this weapon per use
+* **damage:** the damage bonus of the weapon
 * **properties:** the properties of this weapon that determine usage, e.g. ranged, magic, two-handed
 
 ### Offhand
@@ -76,3 +76,11 @@ _Fields:_
   lvlGains: { [string]: number | string | string[] }[]
 }
 ```
+_Fields:_
+* **baseHp:** the base HP of the class
+* **baseDamage:** the base damage of the class
+* **startingWeapons:** the starting weapon and/or offhand wielded by the class
+* **startingArmor:** the starting armor worn by the class
+* **startingSpells:** the starting spells known by the class
+* **startingItems:** the starting inventory of the class
+* **lvlGains:** the effects and bonuses applied to characters of this class for each level
