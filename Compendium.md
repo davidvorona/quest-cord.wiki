@@ -13,6 +13,7 @@ Generic items only have three required fields, though different item types requi
   type: string
 }
 ```
+**type:** the type of item. e.g. weapon, armor, consumable, etc.
 
 ### Weapon
 
