@@ -84,3 +84,29 @@ _Fields:_
 * **startingSpells:** the starting spells known by the class
 * **startingItems:** the starting inventory of the class
 * **lvlGains:** the effects and bonuses applied to characters of this class for each level
+
+## Creature
+
+### Monster
+
+```
+{
+  id: string,
+  name: string,
+  lvl: number,
+  hp: number,
+  damage: number,
+  weapons: string[],
+  armor: string[],
+  loot: string[],
+  zones: string[]
+}
+```
+_Fields:_
+* **lvl:** the level of the monster, used for balancing encounters
+* **hp:** the HP of the monster before bonuses
+* **damage:** the damage of the monster before bonuses
+* **weapons:** the weapons wielded by the monster
+* **armor:** the armor worn by the monster
+* **loot:** the items dropped by the monster on death
+* **zones:** the biomes that this monster can spawn in
