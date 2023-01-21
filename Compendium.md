@@ -27,6 +27,18 @@ _Fields:_
 * **damage:** the amount of damage done by this weapon per use
 * **properties:** the properties of this weapon that determine usage, e.g. ranged, magic, two-handed
 
+### Offhand
+
+```
+Item {
+  effects: { [string]: number | string },
+  properties: string[]
+}
+```
+_Fields:_
+* **effects:** effect values that can be applied to the wielder, e.g. a shield might have an effects value of { ac: 2 }
+* **properties:** the properties of the offhand item that determine usage, e.g. heavy, magic
+
 ### Armor
 
 ```
@@ -38,3 +50,13 @@ Item {
 _Fields:_
 * **ac:** the defense value of the armor
 * **category:** the category of armor, e.g. light, medium, heavy
+
+### Consumables
+
+```
+Item {
+  effects: { [string]: number | string }
+}
+```
+_Fields:_
+* **effects:** effect values that can be applied to a target creature, e.g. a potion might have an effects value of { hp: 2 }
