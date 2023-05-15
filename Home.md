@@ -1,28 +1,20 @@
 Welcome to the quest-cord wiki!
 
-# Who is Quest Lord?
+# What is the Game?
 
-Quest Lord is a semi-sentient bot who loves to create adventures for people. Quest Lord lives on Discord and watches the servers he's been invited to for groups of willing participants that he can thrust into original, randomly-generated adventures that offer treasure, experience, and, well, adventure to their characters.
+The game is run by a controller (called *QuestLord* for now and in the code) who creates quests for parties of users on Discord, and takes their characters through a text-and-image-based, interactive adventure. Users can develop and level up characters as they overcome encounters created by the controller and explore their randomly-generated world.
 
+# Integration with Discord
 
-## engaging users
+The controller uses server heuristics to generate parties and create quests. Alternatively, server admins can start a quest for a party of users.
 
-- a server mod can manually start a quest for a group of users
-- if a group of users are talking, QL might start a quest for them
-- if a group is in VC, QL might start a quest for them
+The game is played via [quests](https://github.com/davidvorona/quest-cord/wiki/Quests), which each contain a party of user characters and a world. A party always comprises users from the same server. Quests are intended to take place in an isolated channel in the party's server, but will work as long the channel's permissions are set correctly.
 
-## creating characters
+User interactions typically include the use of slash commands to respond to events in an [encounter](https://github.com/davidvorona/quest-cord/wiki/Encounters), handle [character](https://github.com/davidvorona/quest-cord/wiki/Characters) creation and management, and respond to various other events.
 
-- once users are added to a quest, they will be prompted to create characters
-- the only choice presented to the user is the class
-- once all characters are created, the quest begins
+# Design Breakdown
 
-## starting a quest
+[QuestLord](https://github.com/davidvorona/quest-cord/wiki/Home) creates a [Quest](https://github.com/davidvorona/quest-cord/wiki/Quests) for a [Party](https://github.com/davidvorona/quest-cord/wiki/Parties) in a [World](https://github.com/davidvorona/quest-cord/wiki/Worlds),
+where it runs their [Characters](https://github.com/davidvorona/quest-cord/wiki/Characters) through [Encounters*](https://github.com/davidvorona/quest-cord/wiki/Encounters) until they die or win.
 
-- a quest will start with a basic combat encounter
-- this will teach most of the game's mechanics
-
-## random encounters
-
-- random encounters occur when users engage with the server
-- the more users in the party that are involved, the greater the chance an encounter will occur
+*Certain undeveloped aspects of a quest, such as cities, rest, etc., would not be considered encounters but are major gameplay elements.*
