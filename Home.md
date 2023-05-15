@@ -19,4 +19,4 @@ Prompts for input, narration, and description of user actions are all examples o
 ## Design Breakdown
 
 [QuestLord](https://github.com/davidvorona/quest-cord/wiki/Home) creates a [Quest](https://github.com/davidvorona/quest-cord/wiki/Quests) for a [Party](https://github.com/davidvorona/quest-cord/wiki/Parties) in a [World](https://github.com/davidvorona/quest-cord/wiki/Worlds),
-where it runs their [Characters](https://github.com/davidvorona/quest-cord/wiki/Characters) through [Encounters*](https://github.com/davidvorona/quest-cord/wiki/Encounters) until they die or win.
+where it runs their [Characters](https://github.com/davidvorona/quest-cord/wiki/Characters) through [Encounters](https://github.com/davidvorona/quest-cord/wiki/Encounters) until they die or win.
