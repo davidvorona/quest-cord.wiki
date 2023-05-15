@@ -69,22 +69,27 @@ _Fields:_
 {
   id: string,
   name: string,
-  baseHp: number,
-  baseDamage: number,
-  startingWeapons: string[],
-  startingArmor: string[],
-  startingSpells: string[],
-  startingItems: string[],
+  hp: number,
+  damage: number,
+  equipment: {
+    weapon: string,
+    offhand: string,
+    armor: string,
+    helm: string,
+    cape: string,
+    boots: string
+  },
+  spells: string[],
+  items: string[],
   lvlGains: { [string]: number | string | string[] }[]
 }
 ```
 _Fields:_
-* **baseHp:** the base HP of the class
-* **baseDamage:** the base damage of the class
-* **startingWeapons:** the starting weapon and/or offhand wielded by the class
-* **startingArmor:** the starting armor worn by the class
-* **startingSpells:** the starting spells known by the class
-* **startingItems:** the starting inventory of the class
+* **hp:** the base HP of the class
+* **damage:** the base damage of the class
+* **equipment:** the starting equipped weapons and armor of the class
+* **spells:** the starting spells known by the class
+* **items:** the starting inventory of the class
 * **lvlGains:** the effects and bonuses applied to characters of this class for each level
 
 ## Creature
