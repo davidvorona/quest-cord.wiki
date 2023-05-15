@@ -2,7 +2,7 @@ Welcome to the quest-cord wiki!
 
 # What is the Game?
 
-The game is run by a controller (called *QuestLord* for now and in the code) who creates quests for parties of users on Discord, and takes their characters through a text-and-image-based, interactive adventure. Users can develop and level up characters as they overcome encounters created by the controller and explore their randomly-generated world.
+The game is run by a controller (called *QuestLord* for now and in the code) who creates quests for parties of users on Discord, and takes their characters through a long-form, text-and-image-based, interactive adventure. Users can develop and level up characters as they overcome encounters created by the controller and explore their randomly-generated world.
 
 # Integration with Discord
 
