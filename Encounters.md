@@ -8,7 +8,7 @@ The goal of encounters is - above all else - to acquire money, XP, and loot.
 
 ## Types of Encounters
 
-### Combat
+### [Combat](https://github.com/davidvorona/quest-cord/wiki/Combat
 
 ### Social
 
