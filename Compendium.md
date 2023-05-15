@@ -63,6 +63,22 @@ Item {
 _Fields:_
 * **effects:** effect values that can be applied to a target creature, e.g. a potion might have an effects value of { hp: 2 }
 
+## Spell
+
+```
+{
+  id: string,
+  name: string,
+  damage: number,
+  properties: string[],
+  effects: { [string]: number | string }
+}
+```
+_Fields:_
+* **damage:** the damage bonus of the spell
+* **properties:** the properties of the spell that determine usage, e.g. ranged
+* **effects:** effect values that can be applied to a target creature
+
 ## Class
 
 ```
