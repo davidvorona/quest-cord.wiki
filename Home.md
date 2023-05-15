@@ -23,4 +23,6 @@ where it runs their [Characters](https://github.com/davidvorona/quest-cord/wiki/
 
 ## The Compendium
 
-The compendium is the library of resources the controller can use to spawn things for ongoing quests. There are several compendium categories, including [Monsters](https://github.com/davidvorona/quest-cord/wiki/Compendium#monster), [Items](https://github.com/davidvorona/quest-cord/wiki/Compendium#item), [Spells](https://github.com/davidvorona/quest-cord/wiki/Compendium#spell), etc. To contribute to the compendium, you must commit to the repository. You can refer to the [Compendium wiki](https://github.com/davidvorona/quest-cord/wiki/Compendium) for the structures of different types of resources.
+The compendium is the library of resources that the controller can use to spawn things for ongoing quests. There are several compendium categories, including [Monsters](https://github.com/davidvorona/quest-cord/wiki/Compendium#monster), [Items](https://github.com/davidvorona/quest-cord/wiki/Compendium#item), [Spells](https://github.com/davidvorona/quest-cord/wiki/Compendium#spell), etc. To contribute to the compendium, you must commit to the repository.
+
+You can refer to the [Compendium wiki](https://github.com/davidvorona/quest-cord/wiki/Compendium) for the structures of different types of resources.
