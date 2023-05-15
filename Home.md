@@ -16,5 +16,3 @@ User interactions typically include the use of slash commands to respond to even
 
 [QuestLord](https://github.com/davidvorona/quest-cord/wiki/Home) creates a [Quest](https://github.com/davidvorona/quest-cord/wiki/Quests) for a [Party](https://github.com/davidvorona/quest-cord/wiki/Parties) in a [World](https://github.com/davidvorona/quest-cord/wiki/Worlds),
 where it runs their [Characters](https://github.com/davidvorona/quest-cord/wiki/Characters) through [Encounters*](https://github.com/davidvorona/quest-cord/wiki/Encounters) until they die or win.
-
-*Certain undeveloped aspects of a quest, such as cities, rest, etc., would not be considered encounters but are major gameplay elements.*
