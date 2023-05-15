@@ -1,1 +1,1 @@
-A party is a group of users and their respective characters within a world created for a quest by the controller.
+A party is a group of users and their respective [characters](https://github.com/davidvorona/quest-cord/wiki/Characters) within a world created for a quest by the controller.
