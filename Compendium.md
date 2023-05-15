@@ -9,7 +9,8 @@ Generic items only have three required fields, though different item types requi
 {
   id: string,
   name: string,
-  type: string
+  type: string,
+  value: number
 }
 ```
 _Fields:_
