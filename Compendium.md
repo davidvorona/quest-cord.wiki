@@ -15,6 +15,7 @@ Generic items only have three required fields, though different item types requi
 ```
 _Fields:_
 * **type:** the type of item, e.g. weapon, armor, consumable, etc.
+* **value** the value in GP of the item
 
 ### Weapon
 
