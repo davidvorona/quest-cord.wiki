@@ -1,0 +1,7 @@
+Combat takes place during a combat encounter, and uses a very simple action economy: a turn is complete once a turn-consuming action is taken. Before that action is taken, the user can decide whether they also want their characters to move or do any number of non-turn-consuming actions.
+
+Moving is a binary thing - a character can either be within melee range or at-range, and same for the opposing monsters. Being "at-range" means the creature can only be hit by its enemy's ranged attacks *if they are at melee range*, and vice versa. If two opposing creatures are both at-range, then neither can hit each other.
+
+*Combat is currently being developed and its design is in no way complete. It's important to note that **this is a Discord bot, and all combat interactions need to be done via slash commands or other channel interactions.** When designing combat, this is unfortunately a limitation that must always be considered.*
+
+*My intentions with combat are to make something that provides enough player choice to make deciding your action in combat at least somewhat engaging. I want it to support class-based combat roles. I want it to be usually fairly easy, with occasional difficulty spikes to drain supplies and threaten the party. I want it to include quick-time events (relatively) that allow active users to respond to random opportunities, e.g. parrying a blow.*
