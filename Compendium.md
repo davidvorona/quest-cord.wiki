@@ -4,7 +4,7 @@ To start, all compendium resources have at least an `id` field and a `name` fiel
 
 ## Item
 
-Generic items only have three required fields, though different item types require different additional fields.
+Generic items only have four required fields, though different item types require different additional fields.
 ```
 {
   id: string,
