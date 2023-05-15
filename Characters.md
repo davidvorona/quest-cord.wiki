@@ -1,0 +1,1 @@
+A character exists within a quest and is owned by a single user. Characters are part of parties, and have their own class, stats, and other state data.
