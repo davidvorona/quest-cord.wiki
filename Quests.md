@@ -1,5 +1,3 @@
-# Quests
-
 Quests are the largest component in the controller's arsenal. Quests are created by the controller to hold a world and a party to explore that world. A quest begins when the users create their characters, and it ends when they win or their characters are all killed.
 
 Through the quest, the controller creates [encounters](https://github.com/davidvorona/quest-cord/wiki/Encounters) for the party. *At this stage in development, all gameplay takes place within encounters, though this is likely to change as new types of events are added that do not qualify as encounters.*
