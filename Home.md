@@ -20,3 +20,7 @@ Prompts for input, narration, and description of user actions are all examples o
 
 [QuestLord](https://github.com/davidvorona/quest-cord/wiki/Home) creates a [Quest](https://github.com/davidvorona/quest-cord/wiki/Quests) for a [Party](https://github.com/davidvorona/quest-cord/wiki/Parties) in a [World](https://github.com/davidvorona/quest-cord/wiki/Worlds),
 where it runs their [Characters](https://github.com/davidvorona/quest-cord/wiki/Characters) through [Encounters](https://github.com/davidvorona/quest-cord/wiki/Encounters) until they die or win.
+
+## The Compendium
+
+The compendium is the library of resources the controller can use to spawn things for ongoing quests. There are several compendium categories, including Monsters, Items, Spells, etc. To contribute to the compendium, you must commit to the repository. You can refer to the [Compendium wiki](https://github.com/davidvorona/quest-cord/wiki/Compendium) for the structures of different types of resources.
