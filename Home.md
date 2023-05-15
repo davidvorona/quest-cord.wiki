@@ -12,6 +12,10 @@ The game is played via [quests](https://github.com/davidvorona/quest-cord/wiki/Q
 
 User interactions typically include the use of slash commands to respond to events in an [encounter](https://github.com/davidvorona/quest-cord/wiki/Encounters), handle [character](https://github.com/davidvorona/quest-cord/wiki/Characters) creation and management, and respond to various other events.
 
+## Integration with ChatGPT
+
+Prompts for input, narration, and description of user actions are all examples of what the game controller might say to a party during a quest. In some cases, these are simple strings filled in programmatically. In others, the controller utilizes ChatGPT to generate unique narration and respond to real user input.
+
 # Design Breakdown
 
 [QuestLord](https://github.com/davidvorona/quest-cord/wiki/Home) creates a [Quest](https://github.com/davidvorona/quest-cord/wiki/Quests) for a [Party](https://github.com/davidvorona/quest-cord/wiki/Parties) in a [World](https://github.com/davidvorona/quest-cord/wiki/Worlds),
