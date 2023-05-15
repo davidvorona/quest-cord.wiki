@@ -6,7 +6,7 @@ Through the quest, the controller creates [encounters](https://github.com/davidv
 
 Quest creation can happen in two major ways. The first is an admin manually starting one for a party of selected users. This section talks primarily about the second method.
 
-When the bot is added to a server, it begins by reading message history within its accessible channels and uses these heuristics to create a more seamless questing experience. For example, its primary method of creating parties is find groups of users that interact often, and then start the quest when they're all interacting on the server at the same time. Another method (in servers less willing to give permissions) would be to occasionally post "jobs" to channels of higher activity that users can click on to sign up - and which serve as entry into a quest. *There are definitely more methods of quest creation that should be discussed.*
+When the bot is added to a server, it begins by reading message history within its accessible channels and uses these heuristics to create a more seamless questing experience. For example, its primary method of creating parties is to find groups of users that interact often, and then start the quest when they're all interacting on the server at the same time. Another method (in servers less willing to give permissions) would be to occasionally post "jobs" to channels of higher activity that users can click on to sign up - and which serve as entry into a quest. *There are definitely more methods of quest creation that should be discussed.*
 
 Ultimately, quest creation should be seamless and tailor itself to the server, insofar as it has sufficient permissions to do so.
 
