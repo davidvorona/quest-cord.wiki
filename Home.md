@@ -8,7 +8,7 @@ The game is run by a controller (called *QuestLord* for now and in the code) who
 
 The controller uses server heuristics to generate parties and create quests. Alternatively, server admins can start a quest for a party of users.
 
-The game is played via [quests](https://github.com/davidvorona/quest-cord/wiki/Quests), which each contain a party of user characters and a world. A party always comprises users from the same server. Quests are intended to take place in an isolated channel in the party's server, but will work as long the channel's permissions are set correctly.
+The game is played via [quests](https://github.com/davidvorona/quest-cord/wiki/Quests), which each contain a party of user characters and exist within a world. A party always comprises users from the same server. Quests are intended to take place in an isolated channel in the party's server, but will work as long the channel's permissions are set correctly.
 
 User interactions typically include the use of slash commands to respond to events in an [encounter](https://github.com/davidvorona/quest-cord/wiki/Encounters), handle [character](https://github.com/davidvorona/quest-cord/wiki/Characters) creation and management, and respond to various other events.
 
