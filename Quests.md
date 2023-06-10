@@ -1,4 +1,4 @@
-Quests are the largest component in the controller's arsenal. Quests are created by the controller to hold a world and a party to explore that world. A quest begins when the users create their characters, and it ends when they win or their characters are all killed.
+Quests are the largest component in the controller's arsenal. Quests are created by the controller to manage a party's adventure within a world. A quest begins when the users create their characters, and it ends when they win or their characters are all killed.
 
 Through the quest, the controller creates [encounters](https://github.com/davidvorona/quest-cord/wiki/Encounters) for the party.
 
@@ -12,7 +12,7 @@ Ultimately, quest creation should be seamless and tailor itself to the server, i
 
 ## World Creation
 
-The first thing that happens when a quest is created is the controller spawning a new world. The world is a randomly generated assortment of biomes, surrounded by an uncrossable ocean.
+The first thing that happens when a quest is created is the controller spawning a new world. If a world already exists within that server, it will be used. The world is a randomly generated assortment of biomes, surrounded by an uncrossable ocean.
 
 ## Character Creation
 
